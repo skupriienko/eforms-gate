@@ -1,0 +1,72 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ted-eforms-schematron-gate"
+version = "0.1.0"
+description = "Zero-dependency EU Public Procurement TED eForms SDK UBL 2.3 Notice, BT-Field Cardinality, Notice Sub-Type & CPV/NUTS Schematron Gate"
+readme = "README.md"
+authors = [
+  { name = "Serhii Kupriienko", email = "61395455+skupriienko@users.noreply.github.com" }
+]
+license = "Apache-2.0"
+license-files = ["LICENSE", "LICENSE-COMMERCIAL.md", "NOTICE"]
+requires-python = ">=3.11"
+keywords = [
+  "ted",
+  "eforms",
+  "ubl-2.3",
+  "eu-procurement",
+  "schematron",
+  "cpv",
+  "nuts",
+  "govtech",
+  "mcp"
+]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Developers",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Software Development :: Quality Assurance",
+  "Typing :: Typed"
+]
+dependencies = []
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.0.0",
+  "ruff>=0.4.0",
+  "mypy>=1.10.0"
+]
+
+[project.scripts]
+ted-eforms-schematron-gate = "ted_eforms_schematron_gate.cli:main"
+ted-eforms-schematron-gate-mcp = "ted_eforms_schematron_gate.mcp_server:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+ted_eforms_schematron_gate = ["py.typed"]
+
+[tool.ruff]
+target-version = "py311"
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM", "RUF"]
+
+[tool.mypy]
+python_version = "3.11"
+strict = true
+warn_return_any = true
+warn_unused_configs = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
