@@ -1,4 +1,4 @@
-"""MCP 2026-07-28 stdio JSON-RPC 2.0 server for ted-eforms-schematron-gate."""
+"""MCP 2026-07-28 stdio JSON-RPC 2.0 server for eforms-gate."""
 
 from __future__ import annotations
 
@@ -6,7 +6,7 @@ import json
 import sys
 from typing import Any, BinaryIO
 
-from ted_eforms_schematron_gate.engine import (
+from eforms_gate.engine import (
     ENGINE_VERSION,
     parse_eforms_json,
     parse_eforms_xml,
@@ -15,8 +15,8 @@ from ted_eforms_schematron_gate.engine import (
     validate_nuts_code,
     verify_receipt,
 )
-from ted_eforms_schematron_gate.license_guard import LicenseError, require_license
-from ted_eforms_schematron_gate.models import EFormsNotice
+from eforms_gate.license_guard import LicenseError, require_license
+from eforms_gate.models import EFormsNotice
 
 MCP_PROTOCOL_VERSION = "2026-07-28"
 MAX_MESSAGE_BYTES = 4 * 1024 * 1024  # 4 MiB frame guard
@@ -135,7 +135,7 @@ def handle_jsonrpc_request(request: dict[str, Any]) -> dict[str, Any] | None:
                 "protocolVersion": MCP_PROTOCOL_VERSION,
                 "capabilities": {"tools": {"listChanged": False}},
                 "serverInfo": {
-                    "name": "ted-eforms-schematron-gate-mcp",
+                    "name": "eforms-gate-mcp",
                     "version": ENGINE_VERSION,
                 },
             },

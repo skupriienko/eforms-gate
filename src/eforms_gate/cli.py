@@ -1,4 +1,4 @@
-"""Command-line interface for ted-eforms-schematron-gate."""
+"""Command-line interface for eforms-gate."""
 
 from __future__ import annotations
 
@@ -7,7 +7,7 @@ import json
 import sys
 from pathlib import Path
 
-from ted_eforms_schematron_gate.engine import (
+from eforms_gate.engine import (
     ENGINE_VERSION,
     parse_eforms_json,
     parse_eforms_xml,
@@ -16,8 +16,8 @@ from ted_eforms_schematron_gate.engine import (
     validate_nuts_code,
     verify_receipt,
 )
-from ted_eforms_schematron_gate.license_guard import LicenseError, require_license
-from ted_eforms_schematron_gate.models import EFormsNotice
+from eforms_gate.license_guard import LicenseError, require_license
+from eforms_gate.models import EFormsNotice
 
 
 def _load_notice(path: Path, fmt: str) -> EFormsNotice:
@@ -38,7 +38,7 @@ def _load_notice(path: Path, fmt: str) -> EFormsNotice:
 def build_parser() -> argparse.ArgumentParser:
     """Build the CLI argument parser."""
     parser = argparse.ArgumentParser(
-        prog="ted-eforms-schematron-gate",
+        prog="eforms-gate",
         description="EU TED eForms SDK UBL 2.3 & CPV/NUTS Schematron Gate",
     )
     parser.add_argument("--version", action="version", version=f"%(prog)s {ENGINE_VERSION}")

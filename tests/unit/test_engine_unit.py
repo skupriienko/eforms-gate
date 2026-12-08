@@ -9,7 +9,7 @@ from pathlib import Path
 
 import pytest
 
-from ted_eforms_schematron_gate.engine import (
+from eforms_gate.engine import (
     compute_cpv_check_digit,
     parse_eforms_xml,
     validate_cpv_code,
@@ -17,8 +17,8 @@ from ted_eforms_schematron_gate.engine import (
     validate_nuts_code,
     verify_receipt,
 )
-from ted_eforms_schematron_gate.license_guard import LicenseError, check_license, require_license
-from ted_eforms_schematron_gate.models import EFormsLot, EFormsNotice
+from eforms_gate.license_guard import LicenseError, check_license, require_license
+from eforms_gate.models import EFormsLot, EFormsNotice
 
 
 def _lot() -> EFormsLot:

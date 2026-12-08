@@ -11,7 +11,7 @@ from datetime import date
 from decimal import Decimal, InvalidOperation
 from typing import Any
 
-from ted_eforms_schematron_gate.models import (
+from eforms_gate.models import (
     EFormsLot,
     EFormsNotice,
     GateReport,

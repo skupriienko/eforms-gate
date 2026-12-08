@@ -1,19 +1,19 @@
 ---
-name: ted-eforms-schematron-gate
+name: eforms-gate
 description: Validate EU TED eForms SDK UBL 2.3 procurement notices, BT-field cardinality, notice sub-types, CPV check digits, and NUTS codes.
 ---
 
-# ted-eforms-schematron-gate Skill
+# eforms-gate Skill
 
 Zero-dependency EU TED eForms UBL 2.3 pre-flight Schematron gate.
 
 ## Commands
 
-- `ted-eforms-schematron-gate validate <file>` — Validate eForms UBL 2.3 XML or JSON notice and emit canonical SHA-256 receipt.
-- `ted-eforms-schematron-gate check-cpv <code >` — Validate EU CPV 8-digit + check-digit (`45000000-7`).
-- `ted-eforms-schematron-gate check-nuts <code >` — Validate EU/EEA NUTS region code (`DE300`).
-- `ted-eforms-schematron-gate verify-receipt <file> <sha256>` — Verify canonical SHA-256 receipt.
-- `ted-eforms-schematron-gate-mcp` — Run MCP 2026-07-28 stdio JSON-RPC 2.0 server (4 MiB frame guard).
+- `eforms-gate validate <file>` — Validate eForms UBL 2.3 XML or JSON notice and emit canonical SHA-256 receipt.
+- `eforms-gate check-cpv <code >` — Validate EU CPV 8-digit + check-digit (`45000000-7`).
+- `eforms-gate check-nuts <code >` — Validate EU/EEA NUTS region code (`DE300`).
+- `eforms-gate verify-receipt <file> <sha256>` — Verify canonical SHA-256 receipt.
+- `eforms-gate-mcp` — Run MCP 2026-07-28 stdio JSON-RPC 2.0 server (4 MiB frame guard).
 
 ## Deterministic Rules
 

@@ -3,9 +3,9 @@ requires = ["setuptools>=61.0"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "ted-eforms-schematron-gate"
-version = "0.1.0"
-description = "Zero-dependency EU Public Procurement TED eForms SDK UBL 2.3 Notice, BT-Field Cardinality, Notice Sub-Type & CPV/NUTS Schematron Gate"
+name = "eforms-gate"
+version = "0.1.1"
+description = "Stop EU TED eForms UBL 2.3 notices from failing portal submission over missing BT-fields, bad CPV check digits, or invalid NUTS codes — zero-dependency Schematron gate."
 readme = "README.md"
 authors = [
   { name = "Serhii Kupriienko", email = "61395455+skupriienko@users.noreply.github.com" }
@@ -45,14 +45,19 @@ dev = [
 ]
 
 [project.scripts]
-ted-eforms-schematron-gate = "ted_eforms_schematron_gate.cli:main"
-ted-eforms-schematron-gate-mcp = "ted_eforms_schematron_gate.mcp_server:main"
+eforms-gate = "eforms_gate.cli:main"
+eforms-gate-mcp = "eforms_gate.mcp_server:main"
+
+[project.urls]
+Homepage = "https://github.com/skupriienko/eforms-gate"
+Repository = "https://github.com/skupriienko/eforms-gate.git"
+Issues = "https://github.com/skupriienko/eforms-gate/issues"
 
 [tool.setuptools.packages.find]
 where = ["src"]
 
 [tool.setuptools.package-data]
-ted_eforms_schematron_gate = ["py.typed"]
+eforms_gate = ["py.typed"]
 
 [tool.ruff]
 target-version = "py311"

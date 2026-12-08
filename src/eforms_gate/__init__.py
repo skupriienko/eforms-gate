@@ -1,6 +1,6 @@
 """EU Public Procurement TED eForms SDK UBL 2.3 Schematron Gate."""
 
-from ted_eforms_schematron_gate.engine import (
+from eforms_gate.engine import (
     ENGINE_VERSION,
     compute_canonical_receipt,
     compute_cpv_check_digit,
@@ -11,13 +11,13 @@ from ted_eforms_schematron_gate.engine import (
     validate_nuts_code,
     verify_receipt,
 )
-from ted_eforms_schematron_gate.license_guard import (
+from eforms_gate.license_guard import (
     LicenseError,
     LicenseStatus,
     check_license,
     require_license,
 )
-from ted_eforms_schematron_gate.models import (
+from eforms_gate.models import (
     EFormsLot,
     EFormsNotice,
     GateReport,
@@ -47,3 +47,5 @@ __all__ = [
     "validate_nuts_code",
     "verify_receipt",
 ]
+
+__version__ = "0.1.1"

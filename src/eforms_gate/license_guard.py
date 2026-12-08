@@ -1,4 +1,4 @@
-"""Zero-dependency commercial license guard for ted-eforms-schematron-gate."""
+"""Zero-dependency commercial license guard for eforms-gate."""
 
 from __future__ import annotations
 
@@ -26,7 +26,7 @@ class LicenseStatus:
 
 def default_license_path() -> Path:
     """Return default user-scoped license key path under Path.home()."""
-    return Path.home() / ".ted-eforms-schematron-gate" / "license.key"
+    return Path.home() / ".eforms-gate" / "license.key"
 
 
 def is_valid_license_format(token: str) -> bool:

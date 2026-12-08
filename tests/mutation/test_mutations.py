@@ -6,8 +6,8 @@ from dataclasses import replace
 from datetime import date
 from decimal import Decimal
 
-from ted_eforms_schematron_gate.engine import validate_cpv_code, validate_notice
-from ted_eforms_schematron_gate.models import EFormsLot, EFormsNotice
+from eforms_gate.engine import validate_cpv_code, validate_notice
+from eforms_gate.models import EFormsLot, EFormsNotice
 
 
 def _base_notice() -> EFormsNotice:

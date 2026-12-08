@@ -6,8 +6,8 @@ import io
 import json
 from pathlib import Path
 
-from ted_eforms_schematron_gate.cli import main as cli_main
-from ted_eforms_schematron_gate.mcp_server import MCP_PROTOCOL_VERSION, serve_stdio
+from eforms_gate.cli import main as cli_main
+from eforms_gate.mcp_server import MCP_PROTOCOL_VERSION, serve_stdio
 
 _SAMPLE_XML = """<?xml version="1.0" encoding="UTF-8"?>
 <ContractNotice>

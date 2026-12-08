@@ -8,12 +8,12 @@ import string
 
 import pytest
 
-from ted_eforms_schematron_gate.engine import (
+from eforms_gate.engine import (
     parse_eforms_xml,
     validate_cpv_code,
     validate_nuts_code,
 )
-from ted_eforms_schematron_gate.mcp_server import MAX_MESSAGE_BYTES, serve_stdio
+from eforms_gate.mcp_server import MAX_MESSAGE_BYTES, serve_stdio
 
 
 def test_fuzz_arbitrary_cpv_and_nuts_strings() -> None:

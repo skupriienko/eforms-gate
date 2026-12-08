@@ -6,12 +6,12 @@ import random
 from datetime import date
 from decimal import Decimal
 
-from ted_eforms_schematron_gate.engine import (
+from eforms_gate.engine import (
     compute_cpv_check_digit,
     validate_cpv_code,
     validate_notice,
 )
-from ted_eforms_schematron_gate.models import EFormsLot, EFormsNotice
+from eforms_gate.models import EFormsLot, EFormsNotice
 
 
 def test_property_cpv_check_digit_roundtrip() -> None:
